@@ -1,4 +1,12 @@
-# Alerta Mamá
+# VoiceRemind
+
+**Voice-first Android app that helps older adults keep their medical appointments.** The user just speaks; an LLM understands the appointment (date, time, reason, place), asks follow-up questions by voice for anything missing, asks for confirmation, and schedules a configurable alarm.
+
+**Stack:** Kotlin · Jetpack Compose · LLM (chat completions API) · speech-to-text and text-to-speech · Android alarms.
+
+---
+
+*Spanish documentation below / Documentación en español:*
 
 App Android para que personas mayores no olviden sus citas médicas. Solo habla y la app guarda la cita con fecha, hora, motivo, lugar y aviso.
 
